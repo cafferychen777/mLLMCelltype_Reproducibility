@@ -1,0 +1,68 @@
+# R specific
+.Rproj.user
+.Rhistory
+.RData
+.Ruserdata
+*.Rproj
+
+# Python specific
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+*.egg-info/
+.installed.cfg
+*.egg
+.ipynb_checkpoints
+
+# OS specific
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Environment variables and API keys
+.env
+*.env
+
+# Data files (consider adding specific data directories if they are large)
+# *.csv
+# *.tsv
+# *.h5ad
+
+# Log files
+logs/
+*.log
+
+# Temporary files
+tmp/
+temp/
+
+# Python
+venv/
+__pycache__/
+*.pyc
+
+# R
+.Rhistory
+.RData
+*.Rproj.user
+
+# OS
+.DS_Store
